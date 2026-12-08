@@ -1,0 +1,234 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.top-bar {
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+}
+
+.site-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+}
+
+.menu li {
+    margin: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    text-decoration: underline;
+}
+
+.box {
+    padding: 20px;
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+#home h1 {
+    color: #065463;
+}
+
+.home-img {
+    width: 220px;
+    border-radius: 5px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.trivia-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.trivia-card img {
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.toggle-check {
+    display: none;
+}
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    background-color: #065463;
+    color: white;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.btn:hover {
+    background-color: #043b46;
+}
+
+.answer-box {
+    display: none;
+    margin-top: 8px;
+    font-weight: bold;
+    color: #0654b3;
+}
+
+.toggle-check:checked + .btn + .answer-box {
+    display: block;
+}
+
+.cat-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.cat-list li {
+    margin: 10px;
+    background-color: #ffffff;
+    padding: 8px 14px;
+    border: 1px solid #ccc;
+}
+
+.cat-list a {
+    color: #0654b3;
+    text-decoration: none;
+}
+
+.cat-list a:hover {
+    text-decoration: underline;
+}
+
+.scores-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.scores-table th,
+.scores-table td {
+    padding: 8px;
+    border: 1px solid #999;
+    text-align: left;
+}
+
+.scores-table th {
+    background-color: #333;
+    color: white;
+}
+
+.puzzle-btn {
+    display: inline-block;
+    padding: 10px 18px;
+    background-color: #0654b3;
+    color: white;
+    cursor: pointer;
+    animation: pulse 2s infinite;
+}
+
+.puzzle-btn:hover {
+    background-color: #065463;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+.puzzle-box {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background-color: #ffffff;
+    border-left: 4px solid #0654b3;
+}
+
+#toggle-puzzle:checked + .puzzle-btn + .puzzle-box {
+    display: block;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+}
+
+.form label,
+.form input,
+.form textarea,
+.form button {
+    margin-top: 10px;
+    padding: 10px;
+}
+
+.form button {
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.form button:hover {
+    background-color: #065463;
+}
+
+.sent-box {
+    display: none;
+    margin-top: 12px;
+    font-weight: bold;
+    color: #065463;
+}
+
+#sent-note:target {
+    display: block;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+}

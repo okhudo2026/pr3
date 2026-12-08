@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Світові дрібниці</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-bar">
+        <div class="site-title">Світові дрібниці</div>
+        <nav aria-label="Навігація">
+            <ul class="menu">
+                <li><a href="#home">Дім</a></li>
+                <li><a href="#trivia">Дрібниці</a></li>
+                <li><a href="#categories">Категорії</a></li>
+                <li><a href="#scores">Рейтинг</a></li>
+                <li><a href="#subscribe">Підписка</a></li>
+                <li><a href="#contact">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="box">
+            <h1>Світові дрібниці</h1>
+            <img src="photo/photo-1516321318423-f06f85e504b3.jpg" alt="" class="home-img">
+            <p>Це простий сайт компанії «Світові дрібниці». Тут зібрані цікаві факти, запитання з різних тем та щоденні головоломки.</p>
+        </section>
+
+        <section id="trivia" class="box">
+            <h2>Дрібниці</h2>
+
+            <div class="trivia-card">
+                <img src="photo/photo-1526778548025-fa2f459cd5c1.jpg" alt="">
+                <div>
+                    <p>Питання 1: Яка країна має найбільше часових поясів разом із заморськими територіями?</p>
+                    <input type="checkbox" id="toggle-a1" class="toggle-check">
+                    <label for="toggle-a1" class="btn">Відповідь</label>
+                    <p class="answer-box">Франція — 12 часових поясів.</p>
+                </div>
+            </div>
+
+            <div class="trivia-card">
+                <img src="photo/photo-1451187580459-43490279c0fa.jpg" alt="">
+                <div>
+                    <p>Питання 2: Скільки часу світло від Сонця летить до Землі?</p>
+                    <input type="checkbox" id="toggle-a2" class="toggle-check">
+                    <label for="toggle-a2" class="btn">Відповідь</label>
+                    <p class="answer-box">Приблизно 8 хвилин і 20 секунд.</p>
+                </div>
+            </div>
+
+            <div class="trivia-card">
+                <img src="photo/photo-1518770660439-4636190af475.jpg" alt="Мікросхема">
+                <div>
+                    <p>Питання 3: Як розшифровується HTML?</p>
+                    <input type="checkbox" id="toggle-a3" class="toggle-check">
+                    <label for="toggle-a3" class="btn">Відповідь</label>
+                    <p class="answer-box">HyperText Markup Language.</p>
+                </div>
+            </div>
+
+            <div class="trivia-card">
+                <img src="photo/photo-1464822759023-fed622ff2c3b.jpg" alt="">
+                <div>
+                    <p>Питання 4: Яка найвища гора в Україні?</p>
+                    <input type="checkbox" id="toggle-a4" class="toggle-check">
+                    <label for="toggle-a4" class="btn">Відповідь</label>
+                    <p class="answer-box">Говерла (2061 м).</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="box">
+            <h2>Категорії</h2>
+            <ul class="cat-list">
+                <li><a href="#trivia">Історія</a></li>
+                <li><a href="#trivia">Наука</a></li>
+                <li><a href="#trivia">Географія</a></li>
+                <li><a href="#trivia">Спорт</a></li>
+            </ul>
+        </section>
+
+        <section id="scores" class="box">
+            <h2>Рейтинг успішності</h2>
+            <table class="scores-table">
+                <thead>
+                    <tr>
+                        <th>Rank</th>
+                        <th>Name</th>
+                        <th>Score</th>
+                        <th>Country</th>
+                        <th>Category</th>
+                        <th>Date</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Олександр Коваленко</td>
+                        <td>950</td>
+                        <td>Україна</td>
+                        <td>Наука</td>
+                        <td>2026-12-05</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Марія Бондаренко</td>
+                        <td>900</td>
+                        <td>Україна</td>
+                        <td>Історія</td>
+                        <td>2026-12-02</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Тарас Шевчук</td>
+                        <td>860</td>
+                        <td>Україна</td>
+                        <td>Географія</td>
+                        <td>2026-11-28</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="subscribe" class="box">
+            <h2>Підписка</h2>
+            <input type="checkbox" id="toggle-puzzle" class="toggle-check">
+            <label for="toggle-puzzle" class="puzzle-btn" aria-label="Головоломка дня">Головоломка дня</label>
+
+            <div class="puzzle-box">
+                <p>Головоломка: Що стає більшим, якщо перевернути догори ногами?</p>
+                <input type="checkbox" id="toggle-puzzle-ans" class="toggle-check">
+                <label for="toggle-puzzle-ans" class="btn">Показати відповідь</label>
+                <p class="answer-box">Число 6 (стає 9).</p>
+            </div>
+        </section>
+
+        <section id="contact" class="box">
+            <h2>Контакти</h2>
+            <p>Напишіть нам повідомлення, якщо маєте запитання.</p>
+            <form class="form" action="#sent-note" method="get">
+                <label for="name">Ім'я</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="msg">Повідомлення</label>
+                <textarea id="msg" name="msg" rows="3" required></textarea>
+
+                <button type="submit">Надіслати</button>
+            </form>
+            <p id="sent-note" class="sent-box">Дякую ваше повідомлення надіслано</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Світові дрібниці <span class="sr-only">Кінець сторінки</span></p>
+    </footer>
+
+</body>
+</html>
